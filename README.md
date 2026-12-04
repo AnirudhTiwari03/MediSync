@@ -36,11 +36,11 @@ Traditionally, purchasing medicines requires visiting a physical pharmacy, check
 
 ## 🛠️ Tech Stack *(Customize this section with your actual tools)*
 
-* **Frontend:** `[e.g., React / Next.js / HTML, CSS, JS]`
-* **Backend:** `[e.g., Node.js / Express / Django / Spring Boot]`
+* **Frontend:** `[e.g., React /HTML, CSS, JS]`
+* **Backend:** `[e.g., Node.js / Express/Spring Boot]`
 * **Database:** `[e.g., PostgreSQL / MongoDB / MySQL]`
-* **AI / OCR Engine:** `[e.g., Tesseract OCR / Google Cloud Vision / OpenAI API]`
-* **Email Service:** `[e.g., Nodemailer / SendGrid / AWS SES]`
+* **AI / OCR Engine:** `[e.g., Tesseract OCR / Google Cloud Vision ]`
+* **Email Service:** `[e.g., AWS SES]`
 
 ---
 
