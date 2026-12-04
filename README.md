@@ -22,7 +22,7 @@ Traditionally, purchasing medicines requires visiting a physical pharmacy, check
 * **Browse & Search:** Easily search for medicines, view detailed descriptions, check availability, and compare prices.
 * **Digital Prescription Upload:** Upload prescription images or documents directly during checkout.
 * **Secure Ordering & Tracking:** Place orders securely online and track real-time order statuses.
-* **Order History:** View and manage previous medicine purchases in one place.
+* **Order History:** View and manage previous medicine purchases at one place.
 
 ### 🤖 AI & Pharmacist Workflow
 * **OCR Prescription Extraction:** Automatically scan uploaded prescriptions using OCR and AI to extract medicine names, dosages, and instructions.
