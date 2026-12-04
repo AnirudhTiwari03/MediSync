@@ -38,7 +38,7 @@ Traditionally, purchasing medicines requires visiting a physical pharmacy, check
 
 * **Frontend:** `[e.g., React /HTML, CSS, JS]`
 * **Backend:** `[e.g., Node.js / Express/Spring Boot]`
-* **Database:** `[e.g., PostgreSQL / MongoDB / MySQL]`
+* **Database:** `[e.g., MongoDB / MySQL]`
 * **AI / OCR Engine:** `[e.g., Tesseract OCR / Google Cloud Vision ]`
 * **Email Service:** `[e.g., AWS SES]`
 
@@ -70,3 +70,4 @@ Traditionally, purchasing medicines requires visiting a physical pharmacy, check
 ## 📄 License
 
 This project is developed for `[Academic / Commercial / Open-Source]` purposes.
+
